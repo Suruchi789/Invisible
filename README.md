@@ -11,5 +11,6 @@ on camera, like a film special effect.
 ## Run it
     pip install opencv-python numpy
     python clock.py
+Use a red cloth. Keep the camera still, and stay out of
+view for the first few seconds while it saves the background.
 
-Keep the camera still, and step out of view while it starts.
